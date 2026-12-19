@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s · Sarwad Hasan Siddiqui",
   },
   description:
-    "Sarwad Hasan Siddiqui: KUET CSE undergraduate and unofficial international research intern working with Kent State University's ATR Lab on AI systems and robotics research.",
+    "Sarwad Hasan Siddiqui: KUET CSE undergraduate and research collaborator with Kent State University's ATR Lab, interested in GPU/HPC engineering, efficient AI systems, agentic AI and continual learning.",
   keywords: [
     "Sarwad Hasan Siddiqui",
     "KUET",
@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "HRI",
     "CUDA",
     "GPU computing",
+    "high-performance computing",
+    "agentic AI",
+    "continual learning",
     "efficient transformers",
     "computer vision",
     "portfolio",
@@ -43,7 +46,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Sarwad Hasan Siddiqui — AI Systems Researcher & Engineer",
     description:
-      "GPU & AI systems research, efficient transformers and computer vision, launched from Khulna.",
+      "GPU and HPC engineering, efficient AI systems, agentic AI and multi-robot continual learning.",
     siteName: "Sarwad Hasan Siddiqui",
   },
   twitter: { card: "summary_large_image", creator: "@Shspianto" },

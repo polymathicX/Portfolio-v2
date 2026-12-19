@@ -30,13 +30,15 @@ export type SiteContent = {
 const epoch = new Date(0);
 
 function withMeta<T extends object>(rows: T[]) {
-  return rows.map((row, i) => ({
-    visible: true,
-    ...row,
-    id: i + 1,
-    sortOrder: i,
-    createdAt: epoch,
-  }));
+  return rows
+    .map((row, i) => ({
+      visible: true,
+      ...row,
+      id: i + 1,
+      sortOrder: i,
+      createdAt: epoch,
+    }))
+    .filter((row) => row.visible);
 }
 
 function seedContent(): SiteContent {

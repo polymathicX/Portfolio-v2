@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 const STATUS_STYLE: Record<string, string> = {
   published: "text-aurora border-aurora/30 bg-aurora/10",
   accepted: "text-ion border-ion/30 bg-ion/10",
+  accepted_presented: "text-ion border-ion/30 bg-ion/10",
   under_review: "text-flare border-flare/30 bg-flare/10",
   poster: "text-plasma border-plasma/30 bg-plasma/10",
   preprint: "text-dim border-line bg-white/5",
@@ -59,7 +60,7 @@ export function Research({ publications }: { publications: Publication[] }) {
             <span className="text-gradient">sent and received.</span>
           </>
         }
-        intro="Human–robot interaction, healthcare AI, computer vision and language technology for Bangla: in print, on posters and in review."
+        intro="Multi-robot continual learning, human–robot interaction, healthcare AI and resilient distributed systems, across published, presented and under-review research."
       />
 
       <Reveal className="mb-10 flex flex-wrap gap-3">

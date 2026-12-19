@@ -11,7 +11,7 @@ export const RESEARCH_LAYERS = [
   {
     label: "Compute",
     title: "Go deeper into the machine.",
-    description: "My focus moved down the stack: GPU computing, efficient transformers and computer vision. The question is how to make intelligence practical to run.",
+    description: "I'm interested in GPU computing, HPC engineering and efficient model inference. My research explores how intelligent systems can run reliably and adapt within computational constraints.",
     evidence: "Explore my research directions",
     href: "#focus",
     caption: "Current direction · AI & GPU systems",
@@ -19,7 +19,7 @@ export const RESEARCH_LAYERS = [
   {
     label: "Collaborate",
     title: "Intelligence has to work together.",
-    description: "At Kent State's ATR Lab, I contribute to robotics research. Our RO-MAN work connects local models, shared knowledge and human feedback for multi-robot search and rescue.",
+    description: "As a research collaborator with Kent State's ATR Lab, I work on multi-robot search and rescue, layered knowledge construction, human-in-the-loop reasoning and continual learning through experience consolidation.",
     evidence: "Read the research",
     href: "#research",
     caption: "Research · human–robot collaboration",

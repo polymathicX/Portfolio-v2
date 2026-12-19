@@ -51,6 +51,7 @@ export type Collection = {
 export const PUBLICATION_STATUSES = [
   { value: "published", label: "Published" },
   { value: "accepted", label: "Accepted" },
+  { value: "accepted_presented", label: "Accepted and presented" },
   { value: "under_review", label: "Under review" },
   { value: "poster", label: "Poster" },
   { value: "preprint", label: "Preprint" },
@@ -148,7 +149,7 @@ export const collections: Record<CollectionKey, Collection> = {
         name: "status",
         label: "Status line",
         type: "text",
-        placeholder: "Active · ICASSP 2027 Grand Challenge",
+        placeholder: "Active · Research direction",
       },
       { name: "summary", label: "Summary", type: "textarea", wide: true },
       {
